@@ -1,0 +1,1 @@
+Let's all get on the same page to determine the flow and duty of each page for the admin. I've added a png of a diagram I built on the way I thought the flow should go. If you want to modify the drawing, pull down the xml file in the Images folder and open it at draw.io  

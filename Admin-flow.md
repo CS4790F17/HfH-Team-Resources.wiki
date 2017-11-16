@@ -1,2 +1,2 @@
 Let's all get on the same page to determine the flow and duty of each page for the admin. I've added a png of a diagram I built on the way I thought the flow should go. If you want to modify the drawing, pull down the xml file in the Docs folder and open it at draw.io 
-![CS4790F17/HfH-Team-Resources](./Docs/adminFlow.PNG)
+![CS4790F17](./Docs/adminFlow.PNG)

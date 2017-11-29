@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1LHG1N4jDf4De7t-3E553bDDMBdtwgjEsjiacyPKiC0I/edit
+https://docs.google.com/document/d/1LHG1N4jDf4De7t-3E553bDDMBdtwgjEsjiacyPKiC0I/edit?usp=sharing

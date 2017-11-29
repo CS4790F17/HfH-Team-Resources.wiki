@@ -8,3 +8,5 @@ Welcome to the HfH-Team-Resources wiki!
 ***
 
 [Old Database PDF](files/DatabaseERDOld.pdf)
+
+[Demographics, Email and Reports Info](files/Habitat_Demographics_Etc.pdf)

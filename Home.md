@@ -4,7 +4,7 @@ Welcome to the HfH-Team-Resources wiki!
 
 
 
-(DatabaseERD PDF)[files/DatabaseERD12092017.pdf]
+[DatabaseERD PDF](files/DatabaseERD12092017.pdf)
 ***
 
 

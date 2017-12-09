@@ -1,6 +1,6 @@
 Welcome to the HfH-Team-Resources wiki!
 
-[[/images/DatabaseERD.png]]
+[[/images/DatabaseErd.png]]
 
 
 

@@ -1,7 +1,10 @@
 Welcome to the HfH-Team-Resources wiki!
 
-[[/images/DatabaseErd.png]]
+[[/images/DatabaseERD.png]]
 
+
+
+(DatabaseERD PDF)[files/DatabaseERD12092017.pdf]
 ***
 
 
